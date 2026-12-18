@@ -1,0 +1,5 @@
+product_code,name,category,price_yen,description
+SK-100,Sakura Notes,Productivity,1200,Note-taking app with offline sync and markdown support
+SK-200,Sakura Chat,Communication,800,Team chat with channels and video calls for up to 50 people
+SK-300,Sakura Vault,Security,2500,Password manager for teams with MFA and audit logs
+SK-400,Sakura Insight,Analytics,4000,Dashboard tool that connects to PostgreSQL and BigQuery

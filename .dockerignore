@@ -1,0 +1,10 @@
+.venv
+.chroma
+.env
+.git
+**/__pycache__
+.pytest_cache
+*.zip
+config/api_keys.json
+tests
+data/web/.crawl-state.json

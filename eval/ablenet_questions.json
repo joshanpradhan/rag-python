@@ -1,0 +1,172 @@
+[
+ {
+  "question": "VPSの支払い方法には何がありますか？",
+  "expected_sources": [
+   "vps/faq/faq04.md",
+   "vps/payment.md"
+  ]
+ },
+ {
+  "question": "銀行振込で支払うことはできますか？",
+  "expected_sources": [
+   "vps/faq/faq04.md",
+   "vps/payment.md"
+  ]
+ },
+ {
+  "question": "VPSを解約するにはどうすればいいですか？",
+  "expected_sources": [
+   "vps/support/vps_ope.md",
+   "vps/faq/faq04.md",
+   "vps/html/vps_kaiyaku.pdf"
+  ]
+ },
+ {
+  "question": "解約の締め切りはいつですか？",
+  "expected_sources": [
+   "vps/faq/faq04.md",
+   "vps/support/vps_ope.md",
+   "vps/html/vps_kaiyaku.pdf"
+  ],
+  "services": [
+   "vps"
+  ]
+ },
+ {
+  "question": "Win4プランの月額料金はいくらですか？",
+  "expected_sources": [
+   "vps/service/plan_fee.md",
+   "vps/index.md",
+   "vps/windows/index.md"
+  ]
+ },
+ {
+  "question": "Windowsプランのメモリは何GBですか？",
+  "expected_sources": [
+   "vps/service/plan_fee.md",
+   "vps/index.md",
+   "vps/windows/index.md",
+   "vps/service/campaign_memory.md"
+  ]
+ },
+ {
+  "question": "リモートデスクトップに接続できません",
+  "expected_sources": [
+   "vps/support/vps_rds_err.md",
+   "vps/support/win_remote.md"
+  ]
+ },
+ {
+  "question": "契約途中でプランを変更できますか？",
+  "expected_sources": [
+   "vps/support/vps_upgrade.md",
+   "vps/faq/faq04.md"
+  ]
+ },
+ {
+  "question": "VPSでMicrosoft Officeは使えますか？",
+  "expected_sources": [
+   "vps/spec/op_office.md"
+  ]
+ },
+ {
+  "question": "Minecraftのサーバーを立てたい",
+  "expected_sources": [
+   "vps/spec/template_minecraft.md"
+  ]
+ },
+ {
+  "question": "パルワールドのマルチプレイサーバーを作れますか？",
+  "expected_sources": [
+   "vps/spec/template_palworld.md"
+  ]
+ },
+ {
+  "question": "Difyやn8nを使えるVPSはありますか？",
+  "expected_sources": [
+   "ai/selfhost-vps/index.md",
+   "ai/selfhost-vps/setup-tool/index.md"
+  ]
+ },
+ {
+  "question": "H100搭載のGPUサーバーについて教えてください",
+  "expected_sources": [
+   "gpu/h100.md"
+  ]
+ },
+ {
+  "question": "EDR・MDRのセキュリティサービスとは何ですか？",
+  "expected_sources": [
+   "security/edr-mdr/index.md"
+  ]
+ },
+ {
+  "question": "ABLENETストレージの料金プランは？",
+  "expected_sources": [
+   "storage/plan.md",
+   "storage/index.md"
+  ]
+ },
+ {
+  "question": "ABLEパネルの2要素認証を設定したい",
+  "expected_sources": [
+   "vps/spec/ablepanel_2factor.md"
+  ]
+ },
+ {
+  "question": "VPSでIPv6を設定する方法",
+  "expected_sources": [
+   "vps/support/vps_ipv6.md",
+   "vps/support/ipv6_detail.md"
+  ]
+ },
+ {
+  "question": "VPSで独自ドメインを使うオプションはありますか？",
+  "expected_sources": [
+   "vps/spec/op_domain.md"
+  ]
+ },
+ {
+  "question": "VPSのSSL証明書オプション",
+  "expected_sources": [
+   "vps/spec/op_ssl.md"
+  ]
+ },
+ {
+  "question": "VPSの申し込みの流れを教えてください",
+  "expected_sources": [
+   "vps/support/vps_flow.md",
+   "vps/faq/faq01.md"
+  ]
+ },
+ {
+  "question": "VPSを複数契約したい",
+  "expected_sources": [
+   "vps/support/multi_contract.md"
+  ]
+ },
+ {
+  "question": "VPSで禁止されている利用内容は？",
+  "expected_sources": [
+   "vps/support/vps_contents.md"
+  ]
+ },
+ {
+  "question": "運営会社の所在地を教えてください",
+  "expected_sources": [
+   "company/profile.md"
+  ]
+ },
+ {
+  "question": "レンタルサーバーで使えるメール機能は？",
+  "expected_sources": [
+   "function/func_mail.md"
+  ]
+ },
+ {
+  "question": "対応しているOSの一覧",
+  "expected_sources": [
+   "vps/spec/index.md"
+  ]
+ }
+]

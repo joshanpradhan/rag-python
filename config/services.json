@@ -1,0 +1,33 @@
+{
+  "default": "general",
+  "labels": {
+    "vps": "VPS",
+    "ai-vps": "AIセルフホストVPS",
+    "game": "ゲームサーバー",
+    "rental-server": "レンタルサーバー",
+    "legacy-rental-server": "旧レンタルサーバー",
+    "storage": "ABLENETストレージ",
+    "gpu": "GPUサーバー",
+    "security": "セキュリティ（EDR/MDR）",
+    "general": "会社情報・共通",
+    "internal": "社内資料"
+  },
+  "rules": [
+    {"pattern": "internal/*", "service": "internal"},
+    {"pattern": "uploads/internal/*", "service": "internal"},
+    {"pattern": "web/ablenet.jp/ai/*", "service": "ai-vps"},
+    {"pattern": "web/ablenet.jp/vps/game*", "service": "game"},
+    {"pattern": "web/ablenet.jp/game/*", "service": "game"},
+    {"pattern": "web/ablenet.jp/vps/*", "service": "vps"},
+    {"pattern": "web/ablenet.jp/legacy_rentalserver/*", "service": "legacy-rental-server"},
+    {"pattern": "web/ablenet.jp/rentalserver/*", "service": "rental-server"},
+    {"pattern": "web/ablenet.jp/faq/*", "service": "rental-server"},
+    {"pattern": "web/ablenet.jp/support/*", "service": "rental-server"},
+    {"pattern": "web/ablenet.jp/function/*", "service": "rental-server"},
+    {"pattern": "web/ablenet.jp/example/*", "service": "rental-server"},
+    {"pattern": "web/ablenet.jp/html/*", "service": "rental-server"},
+    {"pattern": "web/ablenet.jp/storage/*", "service": "storage"},
+    {"pattern": "web/ablenet.jp/gpu/*", "service": "gpu"},
+    {"pattern": "web/ablenet.jp/security/*", "service": "security"}
+  ]
+}

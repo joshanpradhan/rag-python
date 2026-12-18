@@ -1,0 +1,18 @@
+[
+  {"question": "How many days of paid annual leave do full-time employees get?", "expected_answer": "20 days per year.", "expected_source": "leave-policy.md"},
+  {"question": "Can I carry over unused vacation days?", "expected_answer": "Yes, up to 5 days, which expire on March 31 of the following year.", "expected_source": "leave-policy.md"},
+  {"question": "When do I need a doctor's note for sick leave?", "expected_answer": "For sick leave longer than 3 consecutive days.", "expected_source": "leave-policy.md"},
+  {"question": "How long is parental leave for non-birth parents?", "expected_answer": "6 weeks of paid parental leave.", "expected_source": "leave-policy.md"},
+  {"question": "How many days a week can I work from home?", "expected_answer": "Up to 3 days per week; Tuesday and Thursday are office days.", "expected_source": "remote-work.md"},
+  {"question": "Is there an allowance for working from home?", "expected_answer": "Yes, 5,000 yen per month for internet and electricity.", "expected_source": "remote-work.md"},
+  {"question": "Can I work from another country?", "expected_answer": "Yes, with HR approval, up to 30 days per year.", "expected_source": "remote-work.md"},
+  {"question": "What is the hotel limit for a business trip to Tokyo?", "expected_answer": "15,000 yen per night.", "expected_source": "expense-policy.md"},
+  {"question": "How much is the yearly budget for courses and books?", "expected_answer": "100,000 yen per year.", "expected_source": "expense-policy.md"},
+  {"question": "Within how many days must I submit an expense claim?", "expected_answer": "Within 30 days of the purchase.", "expected_source": "expense-policy.md"},
+  {"question": "How long must a password be?", "expected_answer": "At least 14 characters.", "expected_source": "it-security.txt"},
+  {"question": "What should I do if I lose my laptop?", "expected_answer": "Report it to security@sakura-tech.example within 1 hour.", "expected_source": "it-security.txt"},
+  {"question": "Which product is the password manager?", "expected_answer": "SK-300 Sakura Vault.", "expected_source": "products.csv"},
+  {"question": "How much does Sakura Insight cost?", "expected_answer": "4,000 yen.", "expected_source": "products.csv"},
+  {"question": "When is salary paid?", "expected_answer": "On the 25th of every month, or the previous business day if it is a holiday.", "expected_source": "faq.json"},
+  {"question": "What are the core office hours?", "expected_answer": "10:00 to 16:00.", "expected_source": "faq.json"}
+]

@@ -1,0 +1,7 @@
+{
+  "default_groups": ["employees"],
+  "rules": [
+    {"pattern": "hr/*", "groups": ["hr"]},
+    {"pattern": "uploads/*", "groups": ["employees"]}
+  ]
+}

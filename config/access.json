@@ -1,0 +1,7 @@
+{
+  "default_groups": ["public"],
+  "rules": [
+    {"pattern": "internal/*", "groups": ["support"]},
+    {"pattern": "uploads/internal/*", "groups": ["support"]}
+  ]
+}

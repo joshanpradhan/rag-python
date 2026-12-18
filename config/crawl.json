@@ -1,0 +1,32 @@
+{
+  "start_urls": [
+    "https://www.ablenet.jp/",
+    "https://www.ablenet.jp/vps/",
+    "https://www.ablenet.jp/vps/faq/",
+    "https://www.ablenet.jp/vps/support/vps_ope.html",
+    "https://www.ablenet.jp/vps/service/plan_fee.html",
+    "https://www.ablenet.jp/faq/"
+  ],
+  "allow_prefixes": [
+    "https://www.ablenet.jp/",
+    "https://ablenet.jp/"
+  ],
+  "deny_patterns": [
+    "_en\\.html?$",
+    "/en/",
+    "[?&](utm_|fbclid|gclid)",
+    "(?i)/(login|logout|member|mypage|order|cart|apply|entry|signup|cgi-bin)/",
+    "(?i)(contact|inquiry|form)\\.(php|cgi)",
+    "/vps_mainte_(20\\d\\d|history)",
+    "/campaign/20(1\\d|2[0-4])"
+  ],
+  "max_pages": 1500,
+  "delay_seconds": 1.0,
+  "timeout_seconds": 20,
+  "user_agent": "ABLENET-RAG-Crawler/1.0 (internal knowledge base)",
+  "include_pdf": true,
+  "output_dir": "data/web",
+  "host_aliases": {
+    "ablenet.jp": "www.ablenet.jp"
+  }
+}

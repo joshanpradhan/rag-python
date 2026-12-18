@@ -1,0 +1,19 @@
+IT Security Guidelines
+
+Passwords
+Passwords must be at least 14 characters long.
+Passwords must be changed every 180 days, and the last 5 passwords cannot be reused.
+Multi-factor authentication (MFA) is required for email, VPN and the HR portal.
+
+Devices
+Laptops must have full-disk encryption turned on.
+Screens must lock automatically after 5 minutes of inactivity.
+Personal USB drives are not allowed on company laptops.
+
+Incidents
+Report a lost device or a suspicious email to security@sakura-tech.example within 1 hour.
+Do not try to fix a security incident yourself; the security team will handle it.
+
+Software
+Only install software from the internal software catalog.
+Requests for new software are reviewed by IT within 5 business days.

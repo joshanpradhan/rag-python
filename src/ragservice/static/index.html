@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowledge Assistant</title>
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <!-- Sign in -->
+  <main id="login" class="login" hidden>
+    <form id="login-form" class="login-card">
+      <div class="login-top">
+        <div class="brand"><span class="logo">A</span> <span data-i18n="appName"></span></div>
+        <button type="button" class="ghost small lang-toggle">EN</button>
+      </div>
+      <p class="muted" data-i18n="loginLead"></p>
+      <label for="api-key" data-i18n="apiKey"></label>
+      <input id="api-key" type="password" autocomplete="off" placeholder="rag_…" required>
+      <p id="login-error" class="error" hidden></p>
+      <button type="submit" class="primary" data-i18n="signIn"></button>
+      <p class="hint" data-i18n="loginHint"></p>
+    </form>
+  </main>
+
+  <!-- App -->
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <div class="brand"><span class="logo">A</span> <span data-i18n="appName"></span></div>
+      <nav class="tabs" id="tabs">
+        <button data-view="chat" class="tab active" data-i18n="tabChat"></button>
+        <button data-view="admin" class="tab" id="admin-tab" hidden data-i18n="tabAdmin"></button>
+      </nav>
+      <div class="user">
+        <span id="user-name"></span>
+        <button class="ghost small lang-toggle">EN</button>
+        <button id="logout" class="ghost small" data-i18n="signOut"></button>
+      </div>
+    </header>
+
+    <!-- Chat view -->
+    <section id="view-chat" class="view chat-view">
+      <div class="chat-main">
+        <div id="messages" class="messages">
+          <div id="welcome" class="welcome">
+            <h1 data-i18n="welcomeTitle"></h1>
+            <p class="muted" data-i18n="welcomeLead"></p>
+            <div class="examples" id="examples"></div>
+          </div>
+        </div>
+        <form id="ask-form" class="composer">
+          <select id="service" class="service-select" aria-label="Service">
+            <option value="" data-i18n="allServices"></option>
+          </select>
+          <textarea id="question" rows="1" maxlength="2000" data-i18n-placeholder="askPlaceholder" required></textarea>
+          <button id="send" type="submit" class="primary" data-i18n="send"></button>
+        </form>
+        <div class="composer-foot">
+          <button id="new-chat" class="ghost small" data-i18n="newChat"></button>
+          <span class="muted small" data-i18n="disclaimer"></span>
+        </div>
+      </div>
+      <aside class="sources-panel" id="sources-panel">
+        <div class="sources-head"><h2 data-i18n="sources"></h2><button id="close-sources" class="ghost small close-sources" data-i18n="close"></button></div>
+        <p id="sources-empty" class="muted small"></p>
+        <ol id="sources" class="sources"></ol>
+      </aside>
+    </section>
+
+    <!-- Admin view -->
+    <section id="view-admin" class="view admin-view" hidden>
+      <div class="cards" id="stat-cards"></div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2 data-i18n="documents"></h2>
+          <div class="actions">
+            <label class="ghost small file-btn"><span data-i18n="upload"></span><input id="upload" type="file" accept=".pdf,.txt,.md,.csv,.json" hidden></label>
+            <button id="sync" class="small" data-i18n="reindex"></button>
+            <button id="crawl" class="small" data-i18n="crawl"></button>
+          </div>
+        </div>
+        <div id="dropzone" class="dropzone" data-i18n="dropzone"></div>
+        <p id="admin-msg" class="small" hidden></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th data-i18n="colFile"></th><th data-i18n="colTitle"></th><th data-i18n="colService"></th><th data-i18n="colAccess"></th><th class="num" data-i18n="colChunks"></th><th data-i18n="colStatus"></th><th data-i18n="colUpdated"></th><th></th></tr></thead>
+            <tbody id="docs"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2 data-i18n="recentQuestions"></h2>
+          <button id="refresh-queries" class="ghost small" data-i18n="refresh"></button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th data-i18n="colTime"></th><th data-i18n="colUser"></th><th data-i18n="colQuestion"></th><th data-i18n="colStatus"></th><th class="num" data-i18n="colLatency"></th><th class="num" data-i18n="colCost"></th><th data-i18n="colFeedback"></th></tr></thead>
+            <tbody id="queries"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+</body>
+</html>

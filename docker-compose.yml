@@ -1,0 +1,42 @@
+# Local / single-server deployment.
+#   docker compose up -d db
+#   docker compose run --rm api python -m ragservice.cli create-key admin --groups employees,hr --admin
+#   docker compose run --rm api python -m ragservice.cli crawl --sync     # website -> data/web -> index
+#   docker compose up -d api
+services:
+  db:
+    build: ./docker/postgres          # pgvector + pg_bigm (Japanese keyword search)
+    image: rag-postgres:pg16-bigm
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-rag}
+      POSTGRES_DB: rag
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  api:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://rag:${POSTGRES_PASSWORD:-rag}@db:5432/rag
+      DATA_DIR: /app/data
+      API_KEYS_FILE: /app/config/api_keys.json
+    volumes:
+      - ./data:/app/data            # documents to index (read by sync and uploads)
+      - ./config:/app/config        # access.json + api_keys.json
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets the container reach Ollama on your computer (Linux too)
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  pgdata:
